@@ -21,3 +21,6 @@ whisper-standalone-win-models-*.zip.*
 __pycache__/
 *.pyc
 Examples/
+
+# Testausgaben - nicht ins Repo
+testEnglisch*.txt
